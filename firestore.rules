@@ -1,0 +1,28 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function signed(){return request.auth != null;}
+  function me(){return request.auth.uid;}
+  match /battles/{bid}{
+   function member(){return signed() && me() in resource.data.members;}
+   function joining(){
+    let d=request.resource.data;
+    let path=/databases/$(database)/documents/invites/$(d.claim);
+    let invite=get(path).data;
+    return resource.data.members == [invite.owner] && d.members == [invite.owner,me()]
+     && me()!=invite.owner && invite.battle==bid && request.time<invite.expires
+     && !existsAfter(path) && d.diff(resource.data).affectedKeys().hasOnly(['members','version','claim']);
+   }
+   allow read: if member();
+   allow create: if signed() && bid.matches('[a-f0-9-]{36}') && request.resource.data.id==bid && request.resource.data.members==[me()] && request.resource.data.version==1;
+   allow update: if signed() && request.resource.data.id==bid && request.resource.data.version==resource.data.version+1 &&
+    ((member() && request.resource.data.members==resource.data.members) || joining());
+   allow delete: if member();
+  }
+  match /invites/{token}{
+   allow get: if signed() && request.time<resource.data.expires;
+   allow create: if signed() && request.resource.data.owner==me() && get(/databases/$(database)/documents/battles/$(request.resource.data.battle)).data.members==[me()] && request.resource.data.expires<=request.time+duration.value(25,'h');
+   allow delete: if signed() && (resource.data.owner==me() || me() in getAfter(/databases/$(database)/documents/battles/$(resource.data.battle)).data.members);
+  }
+ }
+}

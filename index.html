@@ -1,0 +1,158 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20aria-hidden%3D%22true%22%3E%3Cpath%20fill%3D%22%23090912%22%20d%3D%22M13%2017a19%2017%200%200%201%2038%200v13a19%2017%200%200%201-38%200Z%22%2F%3E%3Cpath%20fill%3D%22%23ff334d%22%20d%3D%22M34%202H30Q17%202%2015%2013h8a2%202%200%200%201%200%204h-8v5h6a2%202%200%200%201%200%204h-6v4q0%2010%2011%2013l3-17-6%201Z%22%2F%3E%3Cpath%20fill%3D%22%233385ff%22%20d%3D%22M37%202Q47%204%2049%2013h-8a2%202%200%200%200%200%204h8v5h-6a2%202%200%200%200%200%204h6v4q0%2014-20%2014l11-25-8%201Z%22%2F%3E%3Cpath%20fill%3D%22%23ff334d%22%20d%3D%22M32%2053C14%2053%205%2044%205%2030v-3a2.5%202.5%200%200%201%205%200v3q0%2018%2022%2018v15H19a2%202%200%200%201%200-4h10v-6Z%22%2F%3E%3Cpath%20fill%3D%22%233385ff%22%20d%3D%22M32%2053c18%200%2027-9%2027-23v-3a2.5%202.5%200%200%200-5%200v3q0%2018-22%2018v15h13a2%202%200%200%200%200-4H35v-6Z%22%2F%3E%3C%2Fsvg%3E"><title>Music Battle</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b0b12;color:#f5f5f7;font:15px system-ui;--r:#ff334d;--b:#3385ff;--g:#ffd166;color-scheme:dark}header{border-bottom:1px solid #242431;background:#0e0e17}main,nav{width:min(1060px,92%);margin:auto}nav,.row,.flex,footer,article,.team,.face,button,a{display:flex;align-items:center;gap:12px}nav{height:78px}button,a,input,select{font:inherit;color:inherit;border:0;border-radius:11px;padding:12px 17px;background:#222230;min-width:0}button,a{cursor:pointer;font-weight:650;text-decoration:none;justify-content:center;transition:.2s}button:hover,a:hover{filter:brightness(1.25);transform:translateY(-1px)}.logo{font:bold italic 23px Arial;letter-spacing:-1px;margin-right:auto;padding:0}.logo svg{width:40px;filter:drop-shadow(0 0 10px #8458ff66)}.bare,.logo{background:none}.primary{background:linear-gradient(115deg,#fc304a,#e72454);box-shadow:0 5px 25px #ff334d22}.row,footer{justify-content:space-between}.title{margin:46px 0 24px}h1,h2,p{margin:0}h1{font-size:clamp(29px,4vw,42px);letter-spacing:-1.6px}p,small,.bare,time{color:#a7a7bd}p{margin-top:6px}small,time{font-size:13px}.board,section,dialog{border:1px solid #303041;border-radius:21px;background:#171722;overflow:hidden;margin-bottom:20px}.arena{position:relative;background:radial-gradient(ellipse at left,#ff234544,transparent 59%),radial-gradient(ellipse at right,#167fff55,transparent 59%),#10101c;padding:32px 4% 19px}.teams{display:grid;grid-template-columns:1fr 12% 1fr;align-items:center;position:relative}.team{--c:var(--r);gap:18px;min-width:0}.team:last-child{--c:var(--b);flex-direction:row-reverse;text-align:right}.face{background:linear-gradient(145deg,color-mix(in srgb,var(--c) 50%,#101020),#111121);border:2px solid var(--c);width:68px;aspect-ratio:1;border-radius:100%;justify-content:center;font-size:24px;font-weight:800;position:relative;flex:none;box-shadow:0 0 22px color-mix(in srgb,var(--c) 30%,transparent)}.face img{width:100%;height:100%;border-radius:50%;object-fit:cover}.crown{position:absolute;top:-23px;width:29px;fill:var(--g);transform:rotate(-9deg)}.name{font-weight:750;font-size:22px;overflow-wrap:anywhere;min-width:0}.score{margin-left:auto;color:var(--c);font:900 clamp(48px,7vw,82px)/1 Arial;letter-spacing:-3px;text-shadow:0 0 32px color-mix(in srgb,var(--c) 52%,transparent)}.team:last-child .score{margin:0 auto 0 0}.vs{text-align:center;font:1000 italic 26px Arial;color:white;transform:skew(-6deg);text-shadow:-2px 1px #ff334d,2px -1px #3385ff}.bar{height:6px;background:var(--b);border-radius:8px;margin-top:24px;overflow:hidden}.bar div{height:100%;background:var(--r);border-right:3px solid #fff;transition:width .6s}footer{padding:16px 4%;background:#151520}footer .flex{min-width:0}footer b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}footer time{flex:none}.wave{position:absolute;inset:0;display:flex;align-items:center;gap:3px;opacity:.17;mask-image:linear-gradient(90deg,black,transparent 41%,transparent 59%,black)}i{flex:1;background:currentColor;border-radius:6px;animation:pulse 1s infinite alternate ease-in-out}@keyframes pulse{to{transform:scaleY(.42)}}.big .team{flex-direction:column;gap:10px;text-align:center}.big .score,.big .team:last-child .score{margin:0;font-size:clamp(65px,10vw,110px)}.team button{max-width:100%;overflow-wrap:anywhere;white-space:normal;display:block;background:var(--c);min-width:145px}.big .arena{padding-top:45px}.center{text-align:center}.tabs{display:flex;gap:6px;margin:20px 0;overflow:auto}.tabs button{background:none;color:#aaaabe}.tabs .active{color:white;background:#282839}section,dialog{padding:24px}dialog{margin:auto;width:min(480px,95%);color:white;max-height:92dvh;overflow:auto}dialog::backdrop{background:#03030bd9;backdrop-filter:blur(7px)}label{display:block;margin:15px 0;color:#bbbccd}input,select{background:#0e0e18;border:1px solid #343445}label input,input[type=search],label select{width:100%;margin-top:6px}form .row>*{flex:1;min-width:0}.cover{width:48px;height:48px;border-radius:8px;object-fit:cover;background:linear-gradient(135deg,#ce3159,#3748ba);display:grid;place-items:center;font-size:25px;flex:none}article{padding:14px 0;border-top:1px solid #2d2d3a}article div,.grow{flex:1;min-width:0;overflow-wrap:anywhere}article button,article a{padding:9px}.tools{flex-wrap:wrap;margin:18px 0}.tools input{flex:1;width:auto;margin:0;min-width:160px}.danger{color:#ff6678}.gold{color:var(--g)}.result{width:100%;justify-content:start;text-align:left;margin:5px 0}#results{max-height:245px;overflow:auto}table{width:100%;text-align:left;border-collapse:collapse}td,th{padding:11px 4px;border-bottom:1px solid #343443;overflow-wrap:anywhere}td:nth-child(2),th:nth-child(2){color:#ff6276}td:last-child,th:last-child{color:#67aaff}.point{position:absolute;animation:rise 1s forwards;font:bold 30px Arial;color:white}@keyframes rise{to{transform:translateY(-80px);opacity:0}}.click{cursor:pointer}.click:hover{border-color:#666680}.hint{margin:26px auto;color:#9090a7;background:none;font-size:13px}.wrap{flex-wrap:wrap}main{padding-bottom:55px}
+@media(max-width:700px){nav{height:64px;gap:4px}.logo{font-size:18px;gap:5px}.logo svg{width:31px}button,a,input,select{padding:10px;font-size:13px}.title{margin:26px 0 20px}.team,.team:last-child{flex-direction:column;gap:8px;text-align:center}.team .score,.team:last-child .score{margin:0}.face{width:50px;font-size:17px}.name{font-size:17px;max-width:100%}.vs{font-size:19px}.team button{min-width:0;width:100%}footer{font-size:12px;gap:5px}footer time,small{font-size:11px}section,dialog{padding:14px}.tabs{justify-content:space-between;gap:0}.tabs button{padding:10px 7px}article{gap:6px;font-size:13px}.cover{width:38px;height:38px}article a,article button{padding:7px}.tools{gap:6px}.tools input{flex-basis:100%}nav .bare{font-size:12px}.title p{font-size:12px}.title button{flex:none}table{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+[hidden]{display:none!important}
+body:has(.welcome){background:radial-gradient(ellipse at 0 47%,#52112966,transparent 52%),radial-gradient(ellipse at 100% 49%,#133e8066,transparent 52%),#0b0b12;min-height:100vh}
+.welcome{display:grid;place-items:center;text-align:center;min-height:75svh;padding:35px 0}
+.welcome h1{font:900 italic clamp(38px,7vw,78px)/1.1 Arial;letter-spacing:-.055em}
+.welcome p{font-size:17px;margin:14px auto 30px;max-width:390px;line-height:1.6}
+.welcome button{margin:auto;padding:16px 26px;font-size:16px}
+.google{background:white;color:#151521}
+.mark{display:flex;align-items:center;justify-content:center;gap:5px;height:124px;margin-bottom:24px}
+.mark svg{width:96px;filter:drop-shadow(0 0 23px #6075ff55)}
+.mark i{flex:0 1 5px;max-width:5px}
+#person img{width:28px;height:28px;border-radius:50%}
+#person{padding:7px 12px}
+@media(max-width:480px){#person img{display:none}.mark svg{width:70px}}
+</style>
+<header hidden><nav><button class=logo onclick="home()"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><path fill="#090912" d="M13 17a19 17 0 0 1 38 0v13a19 17 0 0 1-38 0Z"/><path fill="#ff334d" d="M34 2H30Q17 2 15 13h8a2 2 0 0 1 0 4h-8v5h6a2 2 0 0 1 0 4h-6v4q0 10 11 13l3-17-6 1Z"/><path fill="#3385ff" d="M37 2Q47 4 49 13h-8a2 2 0 0 0 0 4h8v5h-6a2 2 0 0 0 0 4h6v4q0 14-20 14l11-25-8 1Z"/><path fill="#ff334d" d="M32 53C14 53 5 44 5 30v-3a2.5 2.5 0 0 1 5 0v3q0 18 22 18v15H19a2 2 0 0 1 0-4h10v-6Z"/><path fill="#3385ff" d="M32 53c18 0 27-9 27-23v-3a2.5 2.5 0 0 0-5 0v3q0 18-22 18v15h13a2 2 0 0 0 0-4H35v-6Z"/></svg>Music Battle</button><button class=bare onclick="home()">My Battles</button><button onclick="profile()" id=person>Profile</button></nav></header><main></main><dialog id=modal></dialog>
+<script>
+const $=s=>document.querySelector(s),main=$('main'),modal=$('dialog'),esc=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),uid=()=>crypto.randomUUID(),key='music-battle-v1',colors=['#ff5268','#559aff'],date=t=>new Date(t).toLocaleDateString('en',{month:'short',day:'numeric',year:'numeric'}),norm=s=>s.trim().toLowerCase(),pic=u=>/^(https:\/\/|data:image\/jpeg;base64,)/.test(u)?esc(u):'',cover=s=>pic(s.art)?'<img class=cover src="'+pic(s.art)+'" onerror="this.replaceWith(placeholder())">':'<span class=cover>♫</span>'
+function placeholder(){let n=document.createElement('span');n.className='cover';n.textContent='♫';return n}
+let data=[],id='',tab=0,archive=false,user,db,auth,stop,filter={},loading=true,failure=''
+const current=()=>data.find(b=>b.id===id),scores=b=>b.base.map((n,i)=>n+b.songs.filter(s=>s.p===i&&s.like).length)
+function home(){id='';archive=false;render()}
+function selectView(index){openBattle(id,index)}
+function openBattle(k,t=0){id=k;tab=t;filter={};render()}
+function pop(title,html){modal.innerHTML='<div class=row><h2>'+esc(title)+'</h2><button aria-label="Close" onclick="modal.close()">✕</button></div>'+html;modal.showModal()}
+function welcome(title,copy,action){
+let bars=c=>Array.from({length:16},(_,i)=>'<i style="height:'+ (12+Math.abs(Math.cos(i*5))*i*4)+'px;color:'+c+';animation-delay:-'+i*.13+'s"></i>').join('')
+main.innerHTML='<div class=welcome><div><div class=mark aria-hidden=true>'+bars('var(--r)')+$('.logo svg').outerHTML+'<div style="display:contents">'+bars('var(--b)').split('</i>').slice(0,-1).reverse().join('</i>')+'</i></div></div><h1>'+title+'</h1><p>'+copy+'</p>'+action+'</div></div>'
+}
+function render(){
+$('header').hidden=!user
+if(failure)return welcome('Connection lost',esc(failure),'<button onclick="location.reload()">Try again</button>')
+if(loading)return welcome('Music Battle','Connecting…','')
+if(!user)return welcome('Music Battle',location.hash.startsWith('#join=')?'Sign in to join your private battle.':'Play a song. Win a point. Find out who has better music taste.','<button class=google onclick="login(this)"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.3q0-1-.2-2H12v4.2h6a5 5 0 0 1-2.2 3.3l3.6 2.8q3.2-3 3.2-8.3"/><path fill="#34A853" d="M12 23q4.5 0 7.4-2.4l-3.6-2.8Q14.4 19 12 19a7 7 0 0 1-6.5-4.8L2 17q3 6 10 6"/><path fill="#FBBC05" d="M5.5 14.2a7 7 0 0 1 0-4.4L2 7a11 11 0 0 0 0 10z"/><path fill="#EA4335" d="M12 5a6 6 0 0 1 4.6 1.8l3.2-3.1A11 11 0 0 0 2 7l3.5 2.8A7 7 0 0 1 12 5"/></svg>Sign in with Google</button>')
+if(!data.length)return welcome('Your Battles','Start a matchup or open an invitation from a friend.','<button class=primary onclick="settings(true)">＋ Create Your First Battle</button>')
+let b=current()
+if(!b){
+let list=data.filter(x=>!!x.archive===archive).sort((a,b)=>b.time-a.time)
+main.innerHTML='<div class="row title"><div><h1>'+(archive?'Archived':'Your Battles')+'</h1><p>'+list.length+' '+(archive?'archived':'active')+' battle'+(list.length===1?'':'s')+'</p></div><button class=primary onclick="settings(true)">＋ Create Battle</button></div>'+list.map(x=>board(x,false)).join('')+(archive||data.some(x=>x.archive)?'<button class=hint onclick="archive=!archive;render()">'+(archive?'Back to battles':'View archived battles')+'</button>':'')
+return}
+main.innerHTML='<div class="title row"><h1>'+esc(b.title||b.names.join(' vs '))+'</h1><button onclick="home()">← Battles</button></div><div class=tabs>'+['Battle','Playlist','Statistics','Settings'].map((s,i)=>'<button class="'+(i===tab?'active':'')+'" aria-pressed="'+(i===tab)+'" onclick="selectView('+i+')">'+s+'</button>').join('')+'</div>'+(tab===0?board(b,true):'')+'<section id=panel></section>'
+if(tab<2)historyView(b);else if(tab===2)stats(b);else settings(false)
+}
+function board(b,big){
+let [a,c]=scores(b),last=b.songs.at(-1),leader=a===c?-1:+(c>a),bar=a+c?100*a/(a+c):50
+return `<div class="board ${big?'big':'click'}" ${big?'':`role=button tabindex=0 onkeydown="if(event.key==='Enter')this.click()" onclick="openBattle('${b.id}')"`}><div class=arena><div class=wave>${Array.from({length:136},(_,i)=>`<i style="height:${10+Math.abs(Math.sin(i*47)*Math.cos(i*.24))*72}%;color:var(--${i<68?'r':'b'});animation-delay:-${i%17/10}s"></i>`).join('')}</div><div class=teams>${b.names.map((n,i)=>`<div class=team><div class=face>${leader===i?'<svg class=crown viewBox="0 0 30 22"><path d="M4 17 1 4l8 6L15 0l6 10 8-6-3 13zm0 2h22v3H4z"/></svg>':''}${pic(b.pics[i])?'<img src="'+pic(b.pics[i])+'">':esc(n.slice(0,2).toUpperCase())}</div><div class=name>${esc(n)}</div><div class=score>${[a,c][i]}</div>${big?'<button onclick="song('+i+')">＋ Song for '+esc(n)+'</button>':''}</div>`).join('<div class=vs>VS</div>')}</div><div class=bar><div style="width:${Number(bar)}%"></div></div></div><footer>${big?'<b style="margin:auto">'+(leader<0?'Tied game':esc(b.names[leader])+' leads by '+Math.abs(a-c)+(Math.abs(a-c)===1?' point':' points'))+'</b>':`<div class=flex>${last?cover(last):'♫'}<b>${esc(b.title?b.title+' · ':'')}${last?esc(last.title+' — '+last.artist):'No songs yet'}</b></div><time>${date(b.time)}</time>`}</footer></div>`}
+function settings(fresh){
+let b=fresh?{id:uid(),names:[(user.displayName||'').slice(0,22),''],pics:[user.photoURL||'',''],base:[0,0],songs:[]}:current(),pics=b.pics.slice()
+let html=`<form id=setup><label>Battle name (optional)<input name=title maxlength=50 value="${esc(b.title)}"></label>${b.names.map((n,i)=>`<div class=row><label style="color:${colors[i]}">Player ${i+1}<input required maxlength=22 name=n${i} value="${esc(n)}"></label><label>Starting score<input type=number required min=0 max=99999 name=b${i} value="${b.base[i]}"></label></div><div class=flex><div class=face style="--c:${colors[i]}">${pic(pics[i])?'<img src="'+pic(pics[i])+'">':'♫'}</div><input style="width:100%" type=file accept="image/*" aria-label="Player ${i+1} photo"></div>`).join('')}<br><br><button class=primary>${fresh?'Create Battle':'Save changes'}</button></form>`
+if(fresh)pop('New battle',html);else $('#panel').innerHTML=html+'<hr style="border:1px solid #303040;margin:25px 0"><div class="flex wrap"><button onclick="invite()">Invite opponent</button><button onclick="manage(0)">'+(b.archive?'Restore':'Archive')+'</button><button class=danger onclick="manage(1)">Reset battle</button><button class=danger onclick="manage(2)">Delete battle</button></div>'
+let form=$('#setup')
+form.querySelectorAll('[type=file]').forEach((el,i)=>el.onchange=async()=>{if(!el.files.length)return;form.querySelector('button').disabled=true;try{let im=await createImageBitmap(el.files[0]),c=document.createElement('canvas'),w=Math.min(im.width,im.height);c.width=c.height=192;c.getContext('2d').drawImage(im,(im.width-w)/2,(im.height-w)/2,w,w,0,0,192,192);pics[i]=c.toDataURL('image/jpeg',.8);el.previousElementSibling.innerHTML='<img src="'+pics[i]+'">'}catch{alert('Choose a different image')}finally{form.querySelector('button').disabled=false}})
+form.onsubmit=e=>{e.preventDefault();let f=new FormData(form),names=[0,1].map(i=>f.get('n'+i).trim());if(names.some(n=>!n))return alert('Enter both names');save({...b,title:f.get('title'),names,pics,base:[0,1].map(i=>+f.get('b'+i))})}
+}
+function manage(k){let b=current();if(confirm(['Change archive status?','Erase all songs and starting points?','Permanently delete this battle?'][k]))save(k===1?{...b,base:[0,0],songs:[]}:{...b,archive:!b.archive},k===2,true)}
+function historyView(b){
+$('#panel').innerHTML=`<h2>${tab?'Shared Playlist':'Battle History'}</h2><div class="flex tools"><input id=q type=search placeholder="Search songs or artists" value="${esc(filter.q)}"><select id=who><option value="">All players</option>${b.names.map((n,i)=>'<option value="'+i+'">'+esc(n)+'</option>').join('')}</select><select id=vote ${tab?'hidden':''}><option value="">All results</option><option value=1>Liked</option><option value=0>Rejected</option></select><select id=sort><option value="">Newest</option><option value=1>Oldest</option></select></div><div id=tracks></div>`
+for(let k of ['q','who','vote','sort']){let el=$('#'+k);el.value=filter[k]||'';el.oninput=()=>{filter[k]=el.value;rows()}}
+function rows(){let list=b.songs.filter(s=>(!tab||s.like)&&(!filter.who||s.p==filter.who)&&(!filter.vote||+s.like==filter.vote)&&norm(s.title+' '+s.artist).includes(norm(filter.q||'')));if(!filter.sort)list.reverse()
+$('#tracks').innerHTML=list.map(s=>`<article>${cover(s)}<div><b>${esc(s.title)}</b><br><small>${esc(s.artist)}</small><br><small style="color:${colors[s.p]}">${esc(b.names[s.p])}</small> <time>· ${date(s.time)}</time></div><b class="${s.like?'danger':''}">${s.like?'♥ +1':'✕ 0'}</b><a aria-label="Listen" target=_blank rel=noopener href="${/^https:\/\//.test(s.url)?esc(s.url):'https://www.youtube.com/results?search_query='+encodeURIComponent(s.title+' '+s.artist)}">▶</a><button aria-label="Edit song" onclick="song(${1-s.p},'${s.id}')">•••</button></article>`).join('')||'<p>No songs here yet.</p>'}
+rows()}
+function song(listener,k){
+let b=current(),old=b.songs.find(s=>s.id===k)||{},art=old.art||'',timer,seq=0
+pop(k?'Edit song':'Add a song',`<form id=track>${k?'':'<label>Search music or paste a Spotify / YouTube link<input id=lookup type=search autofocus placeholder="Song or artist…"></label><div id=results></div>'}<div id=art></div><label>Listener<select id=listener>${b.names.map((n,i)=>'<option '+(listener===i?'selected':'')+'>'+esc(n)+'</option>').join('')}</select></label><div class=row><label>Song<input required id=trackname value="${esc(old.title)}"></label><label>Artist<input required id=artist value="${esc(old.artist)}"></label></div><label>Listen link (optional)<input type=url pattern="https://.*" id=url value="${esc(old.url)}"></label><h3 id=question></h3><p id=credit style="margin-bottom:16px"></p><div class=row><button class=primary value=1>♥ Liked +1</button><button value=0>Rejected +0</button></div>${k?'<button type=button class="bare danger" id=remove>Delete song</button>':''}</form>`)
+function updateCredit(){
+let i=$('#listener').selectedIndex
+$('#question').textContent='Did '+b.names[i]+' like it?'
+$('#credit').textContent=b.names[1-i]+' gets 1 point if liked.'
+$('#credit').style.color=colors[1-i]
+}
+$('#listener').onchange=updateCredit
+updateCredit()
+if(k)$('#remove').onclick=()=>{if(confirm('Delete this recommendation and adjust the score?'))save({...b,songs:b.songs.filter(s=>s.id!==k)})}
+else $('#lookup').oninput=e=>{clearTimeout(timer);let q=e.target.value.trim(),token=++seq,r=$('#results');r.innerHTML='';if(q.length<2)return
+timer=setTimeout(async()=>{r.textContent='Searching…';try{
+let link=/^https:\/\/(open\.spotify\.com|(?:www\.|music\.)?youtube\.com|youtu\.be)\//i.test(q)
+if(link)$('#url').value=q
+let res=await fetch((link?(q.includes('spotify.com/')?'https://open.spotify.com/oembed?url=':'https://www.youtube.com/oembed?format=json&url='):'https://itunes.apple.com/search?entity=song&limit=8&term=')+encodeURIComponent(q)),j=await res.json()
+if(token!==seq||!r.isConnected)return
+let list=link?[{title:j.title,artist:j.author_name||'',art:j.thumbnail_url,url:q}]:j.results.map(x=>({title:x.trackName,artist:x.artistName,art:x.artworkUrl100,url:x.trackViewUrl}))
+r.innerHTML=list.map(x=>'<button type=button class=result>'+cover(x)+'<span>'+esc(x.title)+'<br><small>'+esc(x.artist)+'</small></span></button>').join('')||'No matches. Enter details below.'
+r.querySelectorAll('button').forEach((el,i)=>el.onclick=()=>{let x=list[i];art=x.art||'';$('#art').innerHTML=cover(x);$('#trackname').value=x.title;$('#artist').value=x.artist;$('#url').value=x.url;r.innerHTML='';$('#lookup').value=''})
+if(link)r.firstElementChild?.click()
+}catch{if(token===seq)r.textContent='Lookup unavailable. Enter the details below.'}},270)}
+$('#track').onkeydown=e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT')e.preventDefault()}
+$('#track').onsubmit=e=>{e.preventDefault();let s={id:k||uid(),p:1-$('#listener').selectedIndex,title:$('#trackname').value.trim(),artist:$('#artist').value.trim(),url:$('#url').value,art,like:e.submitter.value==='1',time:old.time||Date.now()}
+if(!s.title||!s.artist)return
+if(b.songs.some(x=>x.id!==k&&((norm(x.title)===norm(s.title)&&norm(x.artist)===norm(s.artist))||(s.url&&x.url===s.url)))&&!confirm('Already introduced in this battle. Save anyway?'))return
+save({...b,songs:k?b.songs.map(x=>x.id===k?s:x):[...b.songs,s]},false,false,!k&&s.like?s.p:-1)}
+}
+function stats(b){
+let a=b.base.slice(),path=[a.slice()],gap=[0,0],back=[0,0],pct=(x,y)=>y?+(100*x/y).toFixed(1)+'%':'—'
+function check(){for(let i of [0,1]){let d=a[1-i]-a[i];gap[i]=Math.max(gap[i],d);if(d<0)back[i]=Math.max(back[i],gap[i])}}
+check();for(let s of b.songs){a[s.p]+=+s.like;path.push(a.slice());check()}
+let values=b.names.map((n,i)=>{let l=b.songs.filter(s=>s.p===i),wins=l.filter(s=>s.like).length,st=0,best=0,top=v=>{let m=new Map;for(let s of l)if(s.like===v)m.set(norm(s.artist),(m.get(norm(s.artist))||0)+1);let key=[...m].sort((a,b)=>b[1]-a[1])[0]?.[0];return l.find(s=>norm(s.artist)===key)?.artist||'—'}
+for(let s of l){st=s.like?st+1:0;best=Math.max(best,st)}
+return [a[i],l.length,l.length-wins,pct(wins,l.length),best,st,new Set(l.map(s=>norm(s.artist))).size,top(true),top(false),back[i]]})
+$('#panel').innerHTML='<h2>Music compatibility · '+pct(b.songs.filter(s=>s.like).length,b.songs.length)+'</h2><p>Score progression from starting points to today</p><svg viewBox="0 0 600 150" width="100%">'+colors.map((c,i)=>'<polyline fill="none" stroke="'+c+'" stroke-width="4" points="'+path.map((v,j)=>(4+j*590/Math.max(1,path.length-1))+','+(144-v[i]*138/Math.max(1,...a))).join(' ')+'"/>').join('')+'</svg><table><tr><th>Statistics</th>'+b.names.map(n=>'<th>'+esc(n)+'</th>').join('')+'</tr>'+['Total points','Introduced','Rejected','Success rate','Best streak','Current streak','Unique artists','Top artist','Most rejected artist','Biggest comeback'].map((n,i)=>'<tr><td>'+n+'</td><td>'+esc(values[0][i])+'</td><td>'+esc(values[1][i])+'</td></tr>').join('')+'</table>'}
+
+async function save(b,del=false,exit=false,point=-1){
+let before=current(),next={...b,time:Date.now(),version:(b.version||0)+1},width=$('.bar div')?.style.width
+try{
+if(user){
+let ref=db.collection('battles').doc(b.id)
+if(!b.members)next.members=[user.uid]
+await db.runTransaction(async tx=>{if(!b.members){tx.set(ref,next);return}let snap=await tx.get(ref);if(snap.data()?.version!==b.version)throw Error('Battle changed. Reopen and retry.');if(del)tx.delete(ref);else tx.set(ref,next)})
+}else return
+modal.close()
+if(exit)return home()
+openBattle(b.id)
+if(point>=0&&current()){
+let el=document.querySelectorAll('.score')[point],end=scores(next)[point],bar=$('.bar div'),target=bar.style.width
+bar.style.width=width;bar.getBoundingClientRect();bar.style.width=target
+el.textContent=end-1;setTimeout(()=>el.textContent=end,120)
+el.animate([{transform:'scale(1)'},{transform:'scale(1.24)',filter:'brightness(2)'},{transform:'scale(1)'}],500)
+let plus=document.createElement('span');plus.className='point';plus.textContent='+1';el.after(plus);setTimeout(()=>plus.remove(),1100)
+}
+}catch(e){alert('Could not save. '+e.message)}}
+const config={apiKey:"AIzaSyAcRs1fCCg9RIIXpsXbY7cdtXOhuz9Sy-M",authDomain:"music-battle-b120f.firebaseapp.com",projectId:"music-battle-b120f",appId:"1:37684047300:web:b8723f6079639679134891",messagingSenderId:"37684047300"}
+async function login(button){
+button.disabled=true
+try{await auth.signInWithPopup(new firebase.auth.GoogleAuthProvider())}catch(e){if(e.code!=='auth/popup-closed-by-user')alert(e.message)}finally{button.disabled=false}}
+function profile(){if(user)pop('Profile','<h3>'+esc(user.displayName)+'</h3><p>'+esc(user.email)+'</p><br><button onclick="auth.signOut()">Sign out</button>')}
+async function invite(){
+if(!user)return profile()
+let b=current();if(b.members.length>1)return alert('This battle already has two participants.')
+try{let token=uid(),link=location.origin+location.pathname+'#join='+token
+await db.collection('invites').doc(token).set({battle:id,owner:user.uid,expires:firebase.firestore.Timestamp.fromMillis(Date.now()+86400000)})
+pop('Invite opponent','<p>Anyone with this link can claim the second seat within 24 hours.</p><label>Private link<input readonly value="'+esc(link)+'"></label><button id=copy>Copy link</button>')
+$('#copy').onclick=async()=>{await navigator.clipboard.writeText(link);$('#copy').textContent='Copied'}
+}catch(e){alert(e.message)}}
+async function join(token){try{
+let ref=db.collection('invites').doc(token),snap=await ref.get(),v=snap.data()
+if(!v||v.owner===user.uid||!confirm('Join this battle with your Google account?'))return
+let batch=db.batch();batch.update(db.collection('battles').doc(v.battle),{members:[v.owner,user.uid],claim:token,version:firebase.firestore.FieldValue.increment(1)});batch.delete(ref);await batch.commit();location.hash='';openBattle(v.battle)
+}catch{alert('Invitation expired, already used or unavailable.')}}
+async function init(){
+for(let mod of ['app','auth','firestore'])await new Promise((ok,no)=>{let s=document.createElement('script');s.src='https://www.gstatic.com/firebasejs/10.14.1/firebase-'+mod+'-compat.js';s.onload=ok;s.onerror=no;document.head.append(s)})
+firebase.initializeApp(config);db=firebase.firestore();auth=firebase.auth()
+auth.onAuthStateChanged(u=>{
+stop?.();stop=null;user=u;data=[];loading=!!u;failure='';modal.close();modal.innerHTML=''
+$('#person').innerHTML=(pic(u?.photoURL)?'<img alt="" src="'+pic(u.photoURL)+'">':'')+'Profile'
+home()
+if(!u)return
+stop=db.collection('battles').where('members','array-contains',u.uid).onSnapshot(s=>{
+if(user!==u)return
+loading=false;data=s.docs.map(d=>d.data());render()
+},e=>{if(user===u){failure=e.message;render()}})
+if(location.hash.startsWith('#join='))join(location.hash.slice(6))})}
+render();if(typeof window.document!=='undefined')init().catch(()=>{failure='Could not connect to Firebase. Check your connection and reload.';render()})
+</script></html>
+
+

@@ -132,13 +132,46 @@ let b=current();if(b.members.length>1)return alert('This battle already has two 
 try{let token=uid(),link=location.origin+location.pathname+'#join='+token
 await db.collection('invites').doc(token).set({battle:id,owner:user.uid,expires:firebase.firestore.Timestamp.fromMillis(Date.now()+86400000)})
 pop('Invite opponent','<p>Anyone with this link can claim the second seat within 24 hours.</p><label>Private link<input readonly value="'+esc(link)+'"></label><button id=copy>Copy link</button>')
-$('#copy').onclick=async()=>{await navigator.clipboard.writeText(link);$('#copy').textContent='Copied'}
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(link);$('#copy').textContent='Copied'}catch{let input=modal.querySelector('input');input.focus();input.select();$('#copy').textContent='Select Copy on your device'}}
 }catch(e){alert(e.message)}}
-async function join(token){try{
-let ref=db.collection('invites').doc(token),snap=await ref.get(),v=snap.data()
-if(!v||v.owner===user.uid||!confirm('Join this battle with your Google account?'))return
-let batch=db.batch();batch.update(db.collection('battles').doc(v.battle),{members:[v.owner,user.uid],claim:token,version:firebase.firestore.FieldValue.increment(1)});batch.delete(ref);await batch.commit();location.hash='';openBattle(v.battle)
-}catch{alert('Invitation expired, already used or unavailable.')}}
+function clearInvite(){history.replaceState(null,'',location.pathname+location.search)}
+async function join(token){
+const account=user,active=()=>account===user&&location.hash==='#join='+token
+if(!account||!token)return
+function unavailable(e){
+if(!active())return
+const offline=['unavailable','deadline-exceeded','network-request-failed'].includes(e?.code)
+pop('Cannot join battle',offline?'<p>Check your connection and reopen the link.</p>':'<p>This link has expired, was already used, or the battle is full. Ask the host for a fresh invitation.</p>')
+}
+try{
+if(!/^[a-f0-9-]{36}$/i.test(token))return unavailable()
+const ref=db.collection('invites').doc(token),v=(await ref.get()).data()
+if(!active())return
+if(!v)return unavailable()
+if(v.owner===account.uid){
+clearInvite()
+pop('Your invitation','<p>You already own this battle. Send the link to your opponent so they can sign in with their own Google account.</p>')
+return
+}
+pop('Join battle?','<p>Join as '+esc(account.email)+'. Both players can update scores and manage the battle.</p><br><button class=primary id=acceptInvite>Join Battle</button>')
+$('#acceptInvite').onclick=async e=>{
+if(!active())return
+e.currentTarget.disabled=true
+e.currentTarget.textContent='Joining…'
+try{
+const batch=db.batch()
+batch.update(db.collection('battles').doc(v.battle),{members:[v.owner,account.uid],claim:token,version:firebase.firestore.FieldValue.increment(1)})
+batch.delete(ref)
+await batch.commit()
+if(!active())return
+clearInvite()
+modal.close()
+openBattle(v.battle)
+}catch(err){unavailable(err)}
+}
+}catch(err){unavailable(err)}
+}
+window.onhashchange=()=>{if(location.hash.startsWith('#join=')){modal.close();if(user)join(location.hash.slice(6));else render()}}
 async function init(){
 for(let mod of ['app','auth','firestore'])await new Promise((ok,no)=>{let s=document.createElement('script');s.src='https://www.gstatic.com/firebasejs/10.14.1/firebase-'+mod+'-compat.js';s.onload=ok;s.onerror=no;document.head.append(s)})
 firebase.initializeApp(config);db=firebase.firestore();auth=firebase.auth()
